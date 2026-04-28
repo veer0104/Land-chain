@@ -1,0 +1,6 @@
+#t1
+npx hardhat node
+
+#t2
+npm run deploy:local
+npm run frontend
